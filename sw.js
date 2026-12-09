@@ -1,7 +1,7 @@
 // Mera Khata - Rakesh Mart : Service Worker
 // Only caches the static app shell (HTML/icons/manifest).
 // Bump this version string whenever you redeploy index.html so old caches get cleared.
-const CACHE_VERSION = 'mera-khata-v2';
+const CACHE_VERSION = 'rakesh-mart-paylater-v3';
 const APP_SHELL = [
   './index.html',
   './manifest.json',
